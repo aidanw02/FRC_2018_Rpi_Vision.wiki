@@ -8,19 +8,19 @@ Code for Raspberry Pi to stream two camera streams to the DriverStation
 
 The steps I followed are listed below.
 
-1. Install and setup of raspbian lite
+1 Install and setup of raspbian lite
 
-2.Installed Raspbian stretch light
+2 Installed Raspbian stretch light
 
-3.Changed password, hostname, memory split to 16
+3 Changed password, hostname, memory split to 16
 
-4.Enable SSH
+4 Enable SSH
 
-5.Setup networks on lite.
+5 Setup networks on lite.
 
-6.Connect via SSH and putty
+6 Connect via SSH and putty
 
-7.Update and upgrade everything
+7 Update and upgrade everything
 
 8 Install opencv 
 
