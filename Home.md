@@ -26,9 +26,9 @@ The steps I followed are listed below.
 
 9 Follow www.pyimagesearch.com to install opencv, and python3
 
-note: Had to run “sudo make install” instead of “make install”
+  note: Had to run “sudo make install” instead of “make install”
 
-note:Command is not “site-packages” it is “dist-packages”
+  note:Command is not “site-packages” it is “dist-packages”
 
 10 Removed python2.7 from Raspbery Pi
 
@@ -44,11 +44,11 @@ note:Command is not “site-packages” it is “dist-packages”
 
 16 Installed RobotPy on Roborio Using the Robotpy Documentation
 
-note: Pynetworktables is included in the Robotpy install
+  note: Pynetworktables is included in the Robotpy install
 
 17 Installed pyfrc with pip3 on Rpi
 
-note: Pynetworktables is included in the pyfrc install
+  note: Pynetworktables is included in the pyfrc install
 
 18 Used the example code to test the connection between the Rpi and Roborio on our local network
 
@@ -70,4 +70,4 @@ note: Pynetworktables is included in the pyfrc install
 
 27Used our own code to stream three camera feeds to the dash board. One view with stationary line added using opencv
 
-note: Our code is listed above
+  note: Our code is listed above
