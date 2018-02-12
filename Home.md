@@ -2,9 +2,9 @@ Welcome to the FRC_2018_Rpi_Vision wiki!
 
 RaspberryPi_Vision_2018
 
-Code for raspberry pi running python and grip to do vision processing
+Code for Raspberry Pi to stream two camera streams to the DriverStation
 
-"""Please note that this code is in a early development stage and not yet complete!"""
+"""Please note that this code is in early development stage and not yet complete!"""
 
 The steps I followed are listed below.
 
